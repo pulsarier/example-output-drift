@@ -1,0 +1,20 @@
+{
+  "show": {
+    "command": "python parcel.py show",
+    "stdout": "{\"tracking_id\": \"P42\"}\n",
+    "stderr": "",
+    "exit": 0
+  },
+  "pick": {
+    "command": "python parcel.py show | python pick.py id",
+    "stdout": "",
+    "stderr": "Missing field id\n",
+    "exit": 1
+  },
+  "status": {
+    "command": "python parcel.py status",
+    "stdout": "In transit\n",
+    "stderr": "",
+    "exit": 0
+  }
+}

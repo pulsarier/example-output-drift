@@ -1,0 +1,20 @@
+{
+  "total": {
+    "command": "python count.py --total",
+    "stdout": "Total: 3\n",
+    "stderr": "",
+    "exit": 0
+  },
+  "legacy": {
+    "command": "python count.py --legacy",
+    "stdout": "",
+    "stderr": "Use --total\n",
+    "exit": 2
+  },
+  "plain": {
+    "command": "python count.py",
+    "stdout": "3\n",
+    "stderr": "",
+    "exit": 0
+  }
+}
